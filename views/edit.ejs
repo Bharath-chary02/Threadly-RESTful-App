@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Post | Threadly</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="edit-container">
+        <h1>Edit Your Post ✏️</h1>
+
+        <div class="edit-card">
+            <p><strong>Username:</strong> @<%= post.username %></p>
+            <p><strong>Post ID:</strong> <%= post.id %></p>
+
+            <form method="post" action="/posts/<%= post.id %>?_method=PATCH">
+                <label for="content">Post Content</label>
+                <textarea id="content" name="content" rows="6" required><%= post.content.trim() %></textarea>
+                <button type="submit" class="save-btn">💾 Save Changes</button>
+            </form>
+
+            <a href="/posts" class="back-link">⬅ Back to Posts</a>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Post | Threadly</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="newpost-container">
+        <h1>Create a New Post 📝</h1>
+
+        <div class="newpost-card">
+            <form method="post" action="/posts">
+                <label for="username">Username</label>
+                <input type="text" id="username" placeholder="Enter your username" name="username" required>
+
+                <label for="content">Your Thought</label>
+                <textarea id="content" name="content" placeholder="What's on your mind?" required></textarea>
+
+                <button type="submit" class="submit-btn">🚀 Post</button>
+            </form>
+
+            <a href="/posts" class="back-link">⬅ Back to Posts</a>
+        </div>
+    </div>
+</body>
+</html>

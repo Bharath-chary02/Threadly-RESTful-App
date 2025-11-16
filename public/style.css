@@ -1,0 +1,170 @@
+/* ================================
+   THREADLY — Optimized CSS
+   Clean | Minimal | Valid CSS
+================================ */
+
+/* Global Variables */
+:root {
+  --bg-light: #E0DED9;
+  --bg-white: #FDFDFD;
+  --text-dark: #121212;
+  --text-mid: #2C2C2C;
+  --accent-red: #FF4F4F;
+}
+
+/* Global Styling */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--bg-light);
+  color: var(--text-mid);
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  text-align: center;
+  color: var(--text-dark);
+  margin: 20px 0;
+  font-size: 2rem;
+  letter-spacing: 0.5px;
+}
+
+/* ------------------------------
+   Card Base Styles
+------------------------------ */
+.card {
+  background: var(--bg-white);
+  width: 90%;
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 25px 30px;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+/* Apply card look to pages */
+.post,
+.edit-card,
+.newpost-card {
+  background: var(--bg-white);
+  width: 90%;
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 25px 30px;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* ------------------------------
+   Buttons and Links
+------------------------------ */
+button,
+a {
+  text-decoration: none;
+  color: #fff;
+  background: var(--text-dark);
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  display: inline-block;
+  text-align: center;
+}
+
+button:hover,
+a:hover {
+  background: #333;
+}
+
+/* Special Buttons */
+form button {
+  background: var(--accent-red);
+}
+form button:hover {
+  background: #E63E3E;
+}
+
+/* Back and Create Links */
+.back-link,
+.create-link {
+  color: #fff;
+  margin: 20px auto;
+  font-weight: 600;
+  width: 200px;
+  border: 1px solid var(--text-dark);
+  padding: 10px 20px;
+  border-radius: 8px;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.back-link:hover,
+.create-link:hover {
+  background: #333;
+}
+
+/* ------------------------------
+   Forms (Shared)
+------------------------------ */
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-top: 10px;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+input[type="text"],
+textarea {
+  width: 95%;
+  border-radius: 10px;
+  border: 1.5px solid #C7C7C7;
+  padding: 12px 14px;
+  font-size: 1rem;
+  font-family: inherit;
+  background-color: #F9F9F9;
+  color: var(--text-dark);
+  margin-bottom: 15px;
+  transition: all 0.3s ease;
+}
+
+input:focus,
+textarea:focus {
+  border-color: var(--text-dark);
+  background-color: #fff;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.1);
+  outline: none;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 100px;
+  line-height: 1.5;
+}
+
+/* ------------------------------
+   Container Layout
+------------------------------ */
+.container,
+.edit-container,
+.newpost-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 90vh;
+  background-color: var(--bg-light);
+  text-align: left;
+}
